@@ -39,3 +39,15 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# local SQLite demo data (regenerate with `npx tsx lib/seed.ts`)
+analytics.db
+analytics.db-journal
+analytics.db-wal
+analytics.db-shm
+
+# local dashboard pins (user-generated, machine-specific)
+dashboard/pins.json
+
+# generated deck artifact (regenerate with `npx tsx scripts/build-pitch.ts`)
+pitch/analytics-agent.pptx
